@@ -1,0 +1,141 @@
+:root {
+    --primary-color:#213257;
+    --secondary-color: #415970;
+    --accent-color: #f2f8fc;
+    --text-light: #f2f8fc;
+    --bg-light: #f2f8fc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #213257, #6886a3);
+    min-height: 100vh;
+}
+
+.resume-container {
+    width: 210mm; /* Standar A4 */
+    background: white;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    min-height: 297mm;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    padding: 40px 25px;
+}
+
+.profile-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-img i {
+    font-size: 80px;
+    margin-bottom: 15px;
+}
+
+.profile-section h1 {
+    font-size: 22px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.tagline {
+    font-size: 14px;
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.sidebar h3 {
+    border-bottom: 2px solid var(--accent-color);
+    margin: 25px 0 15px;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+.sidebar p, .sidebar li {
+    font-size: 13px;
+    margin-bottom: 8px;
+    list-style: none;
+}
+
+.sidebar i {
+    width: 20px;
+    color: var(--accent-color);
+}
+
+/* Progress Bar Bahasa */
+.lang-item { margin-bottom: 10px; }
+.progress-bar {
+    background: #444;
+    height: 8px;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+.progress-bar div {
+    background: var(--accent-color);
+    height: 100%;
+    border-radius: 4px;
+}
+
+/* Main Content */
+.main-content {
+    padding: 40px;
+    color: #333;
+}
+
+section { margin-bottom: 30px; }
+
+h2 {
+    color: var(--primary-color);
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+hr {
+    border: none;
+    height: 2px;
+    background: var(--accent-color);
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.item { margin-bottom: 15px; }
+.item h4 { font-size: 16px; color: var(--secondary-color); }
+.date { font-style: italic; font-size: 13px; color: #777; margin-bottom: 5px; }
+
+p, ul { font-size: 14px; line-height: 1.6; }
+.main-content ul { margin-left: 20px; }
+
+.cert-list li { margin-bottom: 5px; }
+
+/* Tombol Print */
+.print-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Pengaturan Cetak PDF */
+@media print {
+    body { padding: 0; background: none; }
+    .print-btn { display: none; }
+    .resume-container { box-shadow: none; width: 100%; }
+}
+
